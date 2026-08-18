@@ -18,8 +18,6 @@ import Productos from './pages/admin/Productos.jsx'
 import Inventario from './pages/admin/Inventario.jsx'
 import Cotizaciones from './pages/admin/Cotizaciones.jsx'
 
-// Layout de tienda: navbar + footer envuelven las páginas públicas.
-// El panel /admin usa su propio layout (sidebar) sin navbar/footer de tienda.
 function TiendaLayout({ children }) {
   return (
     <>

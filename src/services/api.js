@@ -1,6 +1,3 @@
-// Cliente HTTP mínimo. En producción, todas estas rutas /api/* las resuelve
-// un backend real (Node/Express, Laravel, Django, etc). El frontend NUNCA
-// debe guardar credenciales sensibles (llaves de pago, SMTP, etc).
 
 const BASE_URL = '/api'
 

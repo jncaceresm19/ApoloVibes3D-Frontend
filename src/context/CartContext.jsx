@@ -3,7 +3,7 @@ import { createContext, useContext, useMemo, useState } from 'react'
 const CartContext = createContext(null)
 
 export function CartProvider({ children }) {
-  const [items, setItems] = useState([]) // [{ id, nombre, precio, cantidad }]
+  const [items, setItems] = useState([])
 
   function agregarProducto(producto, cantidad = 1) {
     setItems(prev => {

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext.jsx'
-import { Star, ShoppingCart, Plus } from 'lucide-react'
+import { Star, ImageOff } from 'lucide-react'
+import { IconShoppingCartPlus } from '@tabler/icons-react'
 
 const ACENTOS = ['#FA7F19', '#F6D976', '#E8863E']
 
@@ -19,13 +20,12 @@ export default function ProductCard({ producto, index = 0 }) {
         flexDirection: 'column',
       }}
     >
-      {/* Imagen con glow de color detrás */}
       <Link to={`/producto/${producto.id}`} style={{ position: 'relative', display: 'block' }}>
         <div
           style={{
             position: 'relative',
             height: 200,
-            background: `radial-gradient(circle at 50% 40%, ${acento}33 0%, var(--surface) 70%)`,
+            background: `radial-gradient(circle at 50% 40%, ${acento}55 0%, var(--surface) 70%)`,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -39,48 +39,58 @@ export default function ProductCard({ producto, index = 0 }) {
               style={{ maxHeight: '75%', maxWidth: '75%', objectFit: 'contain' }}
             />
           ) : (
-            <div style={{ width: 90, height: 90, borderRadius: 12, background: 'var(--surface-2)' }} />
+            <div
+              style={{
+                width: 90,
+                height: 90,
+                borderRadius: 12,
+                background: 'var(--surface-2)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+              }}
+            >
+              <ImageOff size={28} color="var(--text-dim)" strokeWidth={1.5} />
+            </div>
           )}
-        </div>
 
-        {/* Badge: sin stock o descuento (prioridad a sin stock si ambos aplican) */}
-        {producto.sinStock ? (
-          <span
-            style={{
-              position: 'absolute',
-              top: 12,
-              right: 12,
-              background: 'var(--surface-2)',
-              color: 'var(--text-dim)',
-              border: '1px solid var(--line)',
-              fontSize: 11,
-              fontWeight: 700,
-              padding: '4px 10px',
-              borderRadius: 999,
-            }}
-          >
-            Sin stock
-          </span>
-        ) : producto.descuento ? (
-          <span
-            style={{
-              position: 'absolute',
-              top: 12,
-              right: 12,
-              background: acento,
-              color: '#0B0D10',
-              fontSize: 11,
-              fontWeight: 700,
-              padding: '4px 10px',
-              borderRadius: 999,
-            }}
-          >
-            -{producto.descuento}%
-          </span>
-        ) : null}
+          {producto.sinStock ? (
+            <span
+              style={{
+                position: 'absolute',
+                top: 12,
+                right: 12,
+                background: 'var(--surface-2)',
+                color: 'var(--text-dim)',
+                border: '1px solid var(--line)',
+                fontSize: 11,
+                fontWeight: 700,
+                padding: '4px 10px',
+                borderRadius: 999,
+              }}
+            >
+              Sin stock
+            </span>
+          ) : producto.descuento ? (
+            <span
+              style={{
+                position: 'absolute',
+                top: 12,
+                right: 12,
+                background: acento,
+                color: '#0B0D10',
+                fontSize: 11,
+                fontWeight: 700,
+                padding: '4px 10px',
+                borderRadius: 999,
+              }}
+            >
+              -{producto.descuento}%
+            </span>
+          ) : null}
+        </div>
       </Link>
 
-      {/* Contenido */}
       <div style={{ padding: '18px 16px', flex: 1, display: 'flex', flexDirection: 'column', gap: 12 }}>
         <h4 style={{ fontSize: 15, fontWeight: 600, color: 'var(--text)' }}>{producto.nombre}</h4>
 
@@ -153,8 +163,7 @@ export default function ProductCard({ producto, index = 0 }) {
             onMouseEnter={(e) => !producto.sinStock && (e.currentTarget.style.opacity = '.85')}
             onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
           >
-            <ShoppingCart size={16} />
-            <Plus size={11} style={{ position: 'absolute', top: 5, right: 5 }} strokeWidth={3} />
+            <IconShoppingCartPlus size={20} stroke={2} />
           </button>
         </div>
       </div>

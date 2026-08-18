@@ -9,7 +9,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const alScrollear = () => {
-      setScrolled(window.scrollY > 40) // umbral: a partir de 40px de scroll
+      setScrolled(window.scrollY > 40)
     }
     window.addEventListener('scroll', alScrollear)
     return () => window.removeEventListener('scroll', alScrollear)
@@ -22,8 +22,8 @@ export default function Navbar() {
         top: 0,
         zIndex: 100,
         background: scrolled
-          ? 'rgba(250,127,25,.55)'   
-          : 'rgba(250,127,25,1)',    
+          ? 'rgba(250,127,25,.55)'
+          : 'rgba(250,127,25,1)',
         backdropFilter: scrolled ? 'blur(10px)' : 'none',
         borderBottom: '1px solid rgba(30,58,95,.15)',
         transition: 'background .3s ease, backdrop-filter .3s ease'

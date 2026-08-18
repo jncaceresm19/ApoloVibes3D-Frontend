@@ -1,8 +1,5 @@
 import { Link } from 'react-router-dom'
 
-// Hero con imagen de fondo fotográfica (objetos impresos en 3D + logo sticker).
-// El texto se ancla arriba a la izquierda, dejando el resto de la composición
-// (filamento, objetos, logo) visible sin superposición.
 export default function HeroEstatico() {
   return (
     <section
@@ -15,7 +12,6 @@ export default function HeroEstatico() {
         alignItems: 'flex-start',
       }}
     >
-      {/* Imagen de fondo */}
       <img
         src="/media/apolohero.png"
         alt=""
@@ -41,7 +37,7 @@ export default function HeroEstatico() {
           padding: '90px 40px 0',
         }}
       >
-        {/* Bloque de texto, anclado arriba-izquierda */}
+
         <div style={{ maxWidth: 460 }}>
           <span
             style={{
@@ -68,10 +64,10 @@ export default function HeroEstatico() {
               color: '#1E3A5F',
             }}
           >
-            Ideas con <span style={{ color: '#E8863E' }}>buena onda</span>, hechas realidad capa por capa.
+            Impulsando <span style={{ color: '#E8863E' }}>la creatividad</span>, con cada impesión.
           </h1>
           <p style={{ fontSize: 16, color: '#4A5A6A', marginBottom: 30, lineHeight: 1.55 }}>
-            Impresiones 3D personalizadas para makers, talleres y proyectos con actitud. Del diseño a la pieza final, con la energía de Apolo Vibes.
+            De nuestro stock o hecho a tu medida: tu idea, con la energía de Apolo Vibes.
           </p>
           <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
             <Link
