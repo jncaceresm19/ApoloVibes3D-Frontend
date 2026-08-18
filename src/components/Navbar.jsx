@@ -62,6 +62,9 @@ export default function Navbar() {
               <span className="cart-badge">{cantidadTotal}</span>
             )}
           </Link>
+          <Link to="/admin" aria-label="Mi cuenta" style={{ display: 'inline-flex', alignItems: 'center' }}>
+            <img src="/media/user.png" alt="" style={{ width: 24, height: 24, filter: 'brightness(0) invert(1)' }} />
+          </Link>
         </div>
       </div>
     </header>

@@ -163,7 +163,11 @@ export default function ProductCard({ producto, index = 0 }) {
             onMouseEnter={(e) => !producto.sinStock && (e.currentTarget.style.opacity = '.85')}
             onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
           >
-            <IconShoppingCartPlus size={20} stroke={2} />
+            <img
+              src="/media/cart.png"
+              alt=""
+              style={{ width: 25, height: 25, opacity: producto.sinStock ? 0.5 : 1 }}
+            />
           </button>
         </div>
       </div>
