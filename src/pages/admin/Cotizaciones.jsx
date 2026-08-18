@@ -1,7 +1,5 @@
 import { useState } from 'react'
 
-// En producción: reemplazar por useEffect + api.get('/cotizaciones')
-// (el backend devuelve la URL de la imagen guardada, no el archivo en sí).
 const cotizacionesMock = [
   {
     id: 'C-108', nombre: 'Valentina Muñoz', email: 'valentina@mail.com',

@@ -4,7 +4,7 @@ export const categorias = [
   { id: 'filamentos', nombre: 'Filamentos', cantidad: 180 },
   { id: 'resinas', nombre: 'Resinas', cantidad: 64 },
   { id: 'repuestos', nombre: 'Piezas y repuestos', cantidad: 210 },
-  { id: 'diseno', nombre: 'Diseño a medida', cantidad: null },
+  { id: 'diseno', nombre: 'Diseños a medida', cantidad: null },
 ]
 
 export const productos = [

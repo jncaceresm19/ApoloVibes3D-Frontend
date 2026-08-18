@@ -81,9 +81,9 @@ export default function Cotizacion() {
       <span style={{ fontFamily: 'var(--font-mono)', fontSize: 12, color: 'var(--teal)', textTransform: 'uppercase' }}>
         Cotización personalizada
       </span>
-      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 28, margin: '10px 0 8px' }}>Cotiza tu pieza</h1>
+      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 28, margin: '10px 0 8px' }}>Cotiza tu producto</h1>
       <p style={{ color: 'var(--text-dim)', marginBottom: 32 }}>
-        Sube una foto o render de lo que necesitas imprimir. Un especialista la revisa antes de confirmar el precio.
+        Sube una imagen de lo que necesitas imprimir. Revisaremos tu cotización antes de confirmar el precio.
       </p>
 
       <form onSubmit={enviarSolicitud}>
@@ -128,9 +128,7 @@ export default function Cotizacion() {
           <div>
             <label>Material preferido</label>
             <select value={form.material} onChange={e => actualizar('material', e.target.value)}>
-              <option>PLA</option>
-              <option>PETG</option>
-              <option>ABS</option>
+              <option>Filamentos</option>
               <option>Resina</option>
               <option>No estoy seguro</option>
             </select>
