@@ -1,11 +1,14 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import { useCart } from '../context/CartContext.jsx'
 import { ShoppingCart } from 'lucide-react'
+import LoginModal from './LoginModal.jsx'
 
 export default function Navbar() {
   const { cantidadTotal } = useCart()
   const [scrolled, setScrolled] = useState(false)
+  const [showLogin, setShowLogin] = useState(false)
+  const navigate = useNavigate()
 
   useEffect(() => {
     const alScrollear = () => {
@@ -62,11 +65,19 @@ export default function Navbar() {
               <span className="cart-badge">{cantidadTotal}</span>
             )}
           </Link>
-          <Link to="/admin" aria-label="Mi cuenta" style={{ display: 'inline-flex', alignItems: 'center' }}>
+          <button onClick={() => setShowLogin(true)}
+            aria-label="Mi cuenta" style={{
+              display: 'inline-flex', alignItems: 'center', background: 'none',
+              border: 'none', cursor: 'pointer', padding: 0,
+            }}>
             <img src="/media/user.png" alt="" style={{ width: 24, height: 24, filter: 'brightness(0) invert(1)' }} />
-          </Link>
+          </button>
         </div>
       </div>
+
+      {showLogin && (
+        <LoginModal onClose={() => setShowLogin(false)} onLogin={() => { setShowLogin(false), navigate('/admin') }} />
+      )}
     </header>
   )
 }
