@@ -1,5 +1,6 @@
 
 import { Link } from 'react-router-dom'
+import { mediaPath } from '../utils/media.js'
 import { Trash2, Minus, Plus, ShoppingCart, Truck, ArrowRight } from 'lucide-react'
 import { useCart } from '../context/CartContext.jsx'
 
@@ -200,7 +201,7 @@ export default function Carrito() {
                 display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
                 padding: '6px 16px', borderRadius: 6, background: '#ffffffb6',
               }}>
-                <img src="/media/tuu.png" alt="Tuu" style={{ height: 18 }} />
+                <img src={mediaPath('tuu.png')} alt="Tuu" style={{ height: 18 }} />
               </div>
             </div>
           </div>

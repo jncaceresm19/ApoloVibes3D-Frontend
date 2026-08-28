@@ -1,4 +1,5 @@
 import { useParams, Link } from 'react-router-dom'
+import { mediaPath } from '../utils/media.js'
 import { useState } from 'react'
 import { productos, categorias } from '../data/products.js'
 import { useCart } from '../context/CartContext.jsx'
@@ -243,7 +244,7 @@ export default function ProductoDetalle() {
             >
               {!producto.sinStock && (
                 <img
-                  src="/media/cart.png"
+                  src={mediaPath('cart.png')}
                   alt=""
                   style={{ width: 20, height: 20, fliter: 'brightness(0) invert(1)' }}
                 />

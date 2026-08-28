@@ -1,4 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom'
+import { mediaPath } from '../utils/media.js'
 import { useState, useEffect } from 'react'
 import { useCart } from '../context/CartContext.jsx'
 import { ShoppingCart } from 'lucide-react'
@@ -70,7 +71,7 @@ export default function Navbar() {
               display: 'inline-flex', alignItems: 'center', background: 'none',
               border: 'none', cursor: 'pointer', padding: 0,
             }}>
-            <img src="/media/user.png" alt="" style={{ width: 24, height: 24, filter: 'brightness(0) invert(1)' }} />
+            <img src={mediaPath('user.png')} alt="" style={{ width: 24, height: 24, filter: 'brightness(0) invert(1)' }} />
           </button>
         </div>
       </div>

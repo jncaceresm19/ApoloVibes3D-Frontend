@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { mediaPath } from '../utils/media.js'
 import { useCart } from '../context/CartContext.jsx'
 import { Star, ImageOff } from 'lucide-react'
 import { IconShoppingCartPlus } from '@tabler/icons-react'
@@ -188,7 +189,7 @@ export default function ProductCard({ producto, index = 0 }) {
             onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
           >
             <img
-              src="/media/cart.png"
+              src={mediaPath('cart.png')}
               alt=""
               style={{
                 width: 25, height: 25, filter: 'brightness(0) invert(1)',

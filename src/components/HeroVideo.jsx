@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { mediaPath } from '../utils/media.js'
 
 export default function HeroEstatico() {
   return (
@@ -13,7 +14,7 @@ export default function HeroEstatico() {
       }}
     >
       <img
-        src="/media/apolohero.png"
+        src={mediaPath('apolohero.png')}
         alt=""
         aria-hidden="true"
         style={{

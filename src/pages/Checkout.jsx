@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { mediaPath } from '../utils/media.js'
 import { Navigate, Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext.jsx'
 import { iniciarPago } from '../services/payment.js'
@@ -513,7 +514,7 @@ export default function Checkout() {
             ) : (
               <>
                 Pagar con
-                <img src="/media/tuu.png" alt="Tuu" style={{ height: 16, verticalAlign: 'middle' }} />
+                <img src={mediaPath('tuu.png')} alt="Tuu" style={{ height: 16, verticalAlign: 'middle' }} />
                 →
               </>
             )}

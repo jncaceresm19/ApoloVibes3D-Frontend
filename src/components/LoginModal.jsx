@@ -1,4 +1,5 @@
 import { useState, useLayoutEffect } from 'react'
+import { mediaPath } from '../utils/media.js'
 import { createPortal } from 'react-dom'
 
 const overlayStyle = {
@@ -201,7 +202,7 @@ export default function LoginModal({ onClose, onLogin }) {
                             }}
                         >
                             <img
-                                src="/media/apolo-vibes-logo.png"
+                                src={mediaPath('apolo-vibes-logo.png')}
                                 alt=""
                                 aria-hidden="true"
                                 style={{
