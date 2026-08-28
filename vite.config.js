@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/FrontendApoloVibes/',
+  base: '/ApoloVibes3D-Frontend/',
   server: {
     port: 5173,
     proxy: {
